@@ -12,6 +12,7 @@ Seguir lo siguiente pasos para clonar
 Para definir un método con nombre personalizado simplemente utilizamos las etiquetas para dirigir (route) asía el nuevo nombre.
 
 `// GET api/values/all`
+
 `[Route("api/Values/All")]`
 `[HttpGet]`
 `public IEnumerable<string> All()`
