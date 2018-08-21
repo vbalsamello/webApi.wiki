@@ -11,25 +11,24 @@ Seguir lo siguiente pasos para clonar
 # Definir métodos personalizados
 Para definir un método con nombre personalizado simplemente utilizamos las etiquetas para dirigir (route) asía el nuevo nombre.
 
-`// GET api/values/all`
-`[Route("api/Values/All")]`
-`[HttpGet]`
-`public IEnumerable<string> All()`
-        `{`
-            `return new string[] { "value1", "value2" };`
-        `}`
+1. `// GET api/values/all`
+2. `[Route("api/Values/All")]`
+3. `[HttpGet]`
+4.  `public IEnumerable<string> All()`
 
 El nombre por el que será llamado el método es el que se indica como parámetro de Route.
 Podemos definir los siguiente métodos también, que recibiran atributos por parametros:
-`[Route("api/Values/All/{valId}/Val")]`
-`[HttpGet]`
-`public IEnumerable<string> returnVal(string valId)`
+### Método returnVal
+1. `[Route("api/Values/All/{valId}/Val")]`
+2. `[HttpGet]`
+3. `public IEnumerable<string> returnVal(string valId)`
 
-`[Route("api/Values/Val")]`
-`[HttpGet]`
-`public IEnumerable<string> returnVal2(string valId)`
+### Método returnVal2
+1. `[Route("api/Values/Val")]`
+2. `[HttpGet]`
+3. `public IEnumerable<string> returnVal2(string valId)`
 
-Ambos metodos hacen lo mismo pero se llaman y se pasan los parametros de forma diferente.
+Ambos métodos hacen lo mismo pero se llaman y se pasan los parámetros de forma diferente.
 
 Por ejemplo:
 * http://localhost/api/Values/Val?valId=99
