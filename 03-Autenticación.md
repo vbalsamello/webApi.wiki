@@ -13,3 +13,14 @@ Ademas en `Values` ponemos la autenticación en la acción `AllPrivate`.
 
 Si trato de acceder a `http://localhost/api/Values/AllPrivate` me tirara el siguiente mensaje de error `{"Error":true,"Message":"Token NOT send"}`. Si ingreso a `http://localhost/api/Values/AllPublic` me mostrara los valores devueltos por la Api.
 
+Si comento todo el código de la autenticación, y simplemente devuelvo true, voy a poder acceder a todo. Otra cosa que puedo hacer es enviar la autenticación cuando llamo a la Api, puedo utilizar `validKey` e `invalidKey` para ver que falle, pero para que llegue a ese punto debo enviar una autenticación con el esquema `Bearer`.
+
+# Clonamos el proyecto
+Seguir lo siguiente pasos para clonar
+
+1. Abrimos la consola de git.
+2. `$ git clone https://github.com/vbalsamello/webApi.git`
+3. `$ cd webApi/`
+4. `$ git checkout c8dabbb1be1f015e2ecc57b7dd2bf930edb90115`
+5. Abrimos el proyecto clonado.
+6. Listo para ejecutar.
